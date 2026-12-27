@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="plastic" x1="0" y1="0" x2="85%" y2="90%"><stop offset="0%" stop-color="#ffe1cb"/><stop offset="50%" stop-color="#ff997f"/><stop offset="100%" stop-color="#ff765c"/></linearGradient>
+    <linearGradient id="inside" x1="0" y1="0" x2="85%" y2="90%"><stop offset="0%" stop-color="#eb604d"/><stop offset="50%" stop-color="#ff987d"/><stop offset="100%" stop-color="#ffc1a3"/></linearGradient>
+  </defs>
+  <g stroke="#21453b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" transform="rotate(43 60 60)">
+    <path fill="url(#plastic)" d="M56 55C49 53 40 45 39 32C38 12 46 1 60 1Q81 1 81 31C81 43 74 52 66 55Q63 58 65 75L70 106C73 123 48 124 50 106L55 75Q58 58 56 55Z"/>
+    <path fill="url(#inside)" d="M60 8Q74 8 74 31Q73 46 60 48Q46 45 46 30Q46 8 60 8Z" stroke="#c65340" stroke-width="1.8"/>
+    <path fill="#ffffff" opacity=".75" stroke="none" d="M64 12C77 19 72 42 62 43Q57 44 58 40Q71 31 64 12Z"/>
+    <path fill="none" stroke="#ffe9d8" stroke-width="4" d="M47 13Q41 24 44 32M60 59L59 76L55 105"/>
+    <path fill="none" stroke="#dc5a4c" stroke-width="3" d="M65 97L66 108Q66 113 60 114"/>
+    <path stroke-width="2" stroke="#d86550" d="M58.5 94H64M59 89H63"/>
+  </g>
+</svg>
