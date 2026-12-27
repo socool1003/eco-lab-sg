@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <g fill="none" stroke="#21453b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Two rattan chairs -->
+    <path fill="#ed9c51" d="M30 113V89Q30 69 51 69H88Q105 69 105 87V108M153 109V87Q153 70 170 70H207Q226 70 226 90V115"/>
+    <path stroke="#ffd074" stroke-width="4" d="M35 96V86Q35 75 49 74M220 97V87Q220 77 208 76"/>
+    <!-- Grandmother -->
+    <path fill="#ff6952" d="M39 110Q38 86 55 79Q70 73 90 79Q106 82 111 108Z"/>
+    <path fill="#ffc799" d="M65 70V80Q72 93 83 80V70"/>
+    <path fill="#fff7de" stroke-width="2" d="M63 77Q68 81 74 85Q67 94 59 80ZM85 77L74 85Q83 94 90 80Z"/>
+    <path stroke-width="2" d="M74 85V101"/>
+    <circle fill="#ffe296" stroke="none" cx="79" cy="94" r="2.4"/>
+    <g transform="rotate(-6 74 51)">
+      <path fill="#a9c3bb" d="M46 29Q35 24 39 14Q44 4 58 6Q71 8 69 22Z"/>
+      <path stroke="#edf8ec" d="M45 17Q47 11 54 11"/>
+      <path fill="#bed5cd" d="M42 62Q31 57 36 41Q31 26 50 22Q54 11 74 15Q94 12 101 27Q113 35 105 54Q106 68 91 69Z"/>
+      <path fill="#ffc799" d="M46 49Q37 44 37 54Q38 63 49 62Q55 77 77 77Q98 77 103 58L101 40Q84 41 70 29Q64 41 47 44Z"/>
+      <path stroke="#f7fff4" stroke-width="3.5" d="M43 37Q51 37 57 31M76 22Q81 28 93 30"/>
+      <circle fill="#fffcec" stroke-width="2" cx="43" cy="63" r="3.6"/>
+      <g fill="#fc9070" stroke="none">
+        <ellipse cx="57" cy="61" rx="6" ry="3.1"/>
+        <ellipse cx="94" cy="61" rx="5" ry="3"/>
+      </g>
+      <g stroke-width="2.3">
+        <circle cx="63" cy="51" r="10.2"/>
+        <circle cx="91" cy="51" r="10.2"/>
+        <path d="M73 51Q77 48 81 51M52 50L45 47M59 52Q63 46 67 52M87 52Q91 46 95 52"/>
+      </g>
+      <path d="M71 64Q78 72 85 64"/>
+    </g>
+    <!-- Young neighbour giving a thumbs-up -->
+    <path fill="#ffce41" d="M145 109Q144 91 156 81Q165 74 185 76Q211 77 218 112Z"/>
+    <path stroke="#fff3b5" stroke-width="6" d="M157 95H201"/>
+    <path fill="#64d6af" d="M166 77Q181 98 195 77Z"/>
+    <g transform="rotate(7 180 52)">
+      <path fill="#edaa70" d="M151 41L207 37V51Q220 45 217 58Q215 65 205 64Q199 80 178 80Q156 80 150 65Q139 66 139 55Q139 49 147 51Z"/>
+      <path fill="#284a43" d="M148 55Q137 44 143 31Q136 25 145 25L151 25Q156 14 175 18Q174 11 182 16L189 21Q201 16 207 30Q220 36 208 55L202 47L199 39Q194 44 185 44L186 37Q177 46 167 46L169 38Q164 43 156 43L153 55Z"/>
+      <path stroke="#52786a" stroke-width="4" d="M153 34L161 28M170 32L178 26"/>
+      <path d="M156 55Q161 48 166 55M186 55Q191 48 196 55"/>
+      <g fill="#f27f5d" stroke="none">
+        <ellipse cx="158" cy="62" rx="5.4" ry="3.1"/>
+        <ellipse cx="196" cy="62" rx="5.4" ry="3.1"/>
+      </g>
+      <path fill="#ff745e" d="M169 62Q176 64 184 62Q184 72 176 72Q169 72 169 62Z"/>
+    </g>
+    <path fill="#edaa70" d="M204 98L212 85Q211 79 219 75L222 67Q226 62 229 68Q230 72 228 77Q241 75 237 85L233 94Q231 98 222 97L216 107Z"/>
+    <path stroke-width="2" d="M236 84L230 83M234 90L229 89"/>
+    <path stroke="#fa7652" d="M226 54L228 48M237 59L243 55M238 68L246 69"/>
+    <!-- Basil by the window -->
+    <path fill="#3dc793" d="M27 88Q12 87 8 71Q22 70 27 83Q22 67 33 61Q42 76 27 88ZM28 89Q30 76 45 78Q42 92 28 89Z"/>
+    <path fill="#ffca42" d="M15 88H41L38 108H18Z"/>
+    <path stroke="#fff4be" d="M22 95H34"/>
+    <!-- A round table with a striped drop -->
+    <path fill="#4bc99f" d="M7 131L10 153C12 194 248 194 250 153L253 131Z"/>
+    <path stroke="#baf4da" stroke-width="7" d="M29 149L30 163M55 156L56 172M84 160V177M114 162V179M146 162V179M176 160V177M206 156L205 172M231 149L230 163"/>
+    <ellipse fill="#9bf1ca" cx="130" cy="130" rx="123" ry="34"/>
+    <path stroke="#d5ffe6" stroke-width="3.5" d="M29 143Q53 155 101 157M220 115Q230 118 236 123"/>
+    <!-- Water and place settings -->
+    <path fill="#f5ffff" stroke-width="2.7" d="M118 88Q130 84 142 88L139 111Q130 115 121 111Z"/>
+    <path fill="#6adbd5" stroke="none" d="M121 96Q128 99 139 96L137 110Q130 112 123 110Z"/>
+    <path stroke="#fff" stroke-width="2.5" d="M125 95L126 105"/>
+    <g fill="#fff">
+      <ellipse cx="79" cy="132" rx="36" ry="18"/>
+      <ellipse cx="181" cy="132" rx="36" ry="18"/>
+    </g>
+    <g stroke="#87bbae" stroke-width="2">
+      <ellipse cx="79" cy="132" rx="27" ry="11.5"/>
+      <ellipse cx="181" cy="132" rx="27" ry="11.5"/>
+    </g>
+    <g fill="#eff8f4" stroke-width="2.4">
+      <path d="M30 130C23 124 30 114 36 118Q44 122 35 132L31 143Q28 146 26 142Z"/>
+      <path d="M230 130C237 124 230 114 224 118Q216 122 225 132L229 143Q232 146 234 142Z"/>
+    </g>
+    <!-- Glints on the clean china -->
+    <g fill="#ffda4b" stroke-width="2">
+      <path d="M129 24Q131 35 140 36Q131 38 129 49Q127 38 118 36Q127 34 129 24Z"/>
+      <path d="M46 103Q47 111 54 112Q47 114 46 121Q44 114 38 112Q44 111 46 103Z"/>
+      <path d="M211 103Q212 111 219 112Q212 114 211 121Q209 114 203 112Q209 111 211 103Z"/>
+    </g>
+  </g>
+</svg>

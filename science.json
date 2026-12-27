@@ -1,0 +1,56 @@
+{
+  "carbon": {
+    "perKg": { "poultry": 9.87, "tofu": 3.16 },
+    "stages": [
+      { "zh": "土地利用变化", "en": "Land use change", "value": 3.51 },
+      { "zh": "农场养殖", "en": "Farm", "value": 0.93 },
+      { "zh": "动物饲料", "en": "Animal feed", "value": 2.45 },
+      { "zh": "加工", "en": "Processing", "value": 0.61 },
+      { "zh": "运输", "en": "Transport", "value": 0.38 },
+      { "zh": "零售", "en": "Retail", "value": 0.24 },
+      { "zh": "包装", "en": "Packaging", "value": 0.29 },
+      { "zh": "供应链损耗", "en": "Supply chain losses", "value": 1.45 }
+    ],
+    "per100gProtein": { "poultry": 5.70, "tofu": 1.98 },
+    "sources": [
+      {
+        "zh": "每公斤食材的排放",
+        "en": "Emissions per kg of food",
+        "url": "https://ourworldindata.org/grapher/ghg-per-kg-poore?tab=table"
+      },
+      {
+        "zh": "供应链各环节排放",
+        "en": "Emissions by supply chain stage",
+        "url": "https://ourworldindata.org/grapher/food-emissions-supply-chain?country=Beef+%28beef+herd%29~Cheese~Poultry+Meat~Milk~Eggs~Rice&tab=table&time=2018..2018"
+      },
+      {
+        "zh": "每百克蛋白质的排放",
+        "en": "Emissions per 100 g of protein",
+        "url": "https://ourworldindata.org/grapher/ghg-per-protein-poore?tab=table"
+      },
+      {
+        "zh": "原始研究与核算范围",
+        "en": "Poore & Nemecek (2018)",
+        "url": "https://doi.org/10.1126/science.aaq0216"
+      }
+    ]
+  },
+  "waste": {
+    "tables": [
+      { "prepared": 6, "eaten": 4, "plate": 0 },
+      { "prepared": 4, "eaten": 4, "plate": 0 }
+    ],
+    "sources": [
+      {
+        "zh": "新加坡国家环境局按需备餐指南",
+        "en": "NEA · Preparing food in small batches",
+        "url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/food-waste-minimisation-guidebook-for-food-retail-establishments.pdf#page=14"
+      },
+      {
+        "zh": "新加坡国家环境局外食惜食指南",
+        "en": "NEA · Tips for eating out",
+        "url": "https://www.nea.gov.sg/docs/default-source/envision/food-waste/nea_sytwl_foodhandyguide_final.pdf#page=19"
+      }
+    ]
+  }
+}
