@@ -1,0 +1,172 @@
+{
+  "carbon": {
+    "sources": [
+      {
+        "zh": "每公斤食材的排放",
+        "en": "Emissions per kg of food",
+        "url": "https://ourworldindata.org/grapher/ghg-per-kg-poore?tab=table"
+      },
+      {
+        "zh": "供应链各环节排放",
+        "en": "Emissions by supply chain stage",
+        "url": "https://ourworldindata.org/grapher/food-emissions-supply-chain?country=Beef+%28beef+herd%29~Cheese~Poultry+Meat~Milk~Eggs~Rice&tab=table&time=2018..2018"
+      }
+    ],
+    "foods": {
+      "shrimp": {
+        "name": [
+          "养殖虾",
+          "Farmed prawns"
+        ],
+        "grams": 2687,
+        "category": "Prawns (farmed)"
+      },
+      "chick": {
+        "name": [
+          "鸡肉",
+          "Chicken"
+        ],
+        "grams": 987,
+        "category": "Poultry Meat"
+      },
+      "egg": {
+        "name": [
+          "鸡蛋",
+          "Eggs"
+        ],
+        "grams": 467,
+        "category": "Eggs"
+      },
+      "tofu": {
+        "name": [
+          "豆腐",
+          "Tofu"
+        ],
+        "grams": 316,
+        "category": "Tofu"
+      },
+      "spud": {
+        "name": [
+          "土豆",
+          "Potato"
+        ],
+        "grams": 46,
+        "category": "Potatoes"
+      },
+      "tom": {
+        "name": [
+          "番茄",
+          "Tomato"
+        ],
+        "grams": 209,
+        "category": "Tomatoes"
+      },
+      "corn": {
+        "name": [
+          "玉米",
+          "Corn"
+        ],
+        "grams": 170,
+        "category": "Maize"
+      },
+      "fish": {
+        "name": [
+          "养殖鱼",
+          "Farmed fish"
+        ],
+        "grams": 1363,
+        "category": "Fish (farmed)"
+      }
+    }
+  },
+  "waste": {
+    "sources": [
+      {
+        "zh": "新加坡国家环境局 · 菜单规划与先到期先用",
+        "en": "NEA · Menu planning and using earlier expiry dates first",
+        "url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/food-waste-minimisation-guidebook-for-food-retail-establishments.pdf#page=23"
+      }
+    ],
+    "meals": [
+      [
+        "tom",
+        "egg",
+        "番茄炒蛋",
+        "Tomato & eggs",
+        10
+      ],
+      [
+        "egg",
+        "tofu",
+        "豆腐蒸蛋",
+        "Steamed egg & tofu",
+        20
+      ],
+      [
+        "egg",
+        "spud",
+        "土豆蛋饼",
+        "Potato omelette",
+        25
+      ],
+      [
+        "tom",
+        "tofu",
+        "番茄豆腐汤",
+        "Tomato tofu soup",
+        15
+      ],
+      [
+        "tom",
+        "spud",
+        "番茄炖土豆",
+        "Tomato potato stew",
+        30
+      ],
+      [
+        "spud",
+        "tofu",
+        "土豆烧豆腐",
+        "Potato & tofu braise",
+        25
+      ],
+      [
+        "corn",
+        "tom",
+        "番茄玉米汤",
+        "Tomato corn soup",
+        25
+      ],
+      [
+        "corn",
+        "spud",
+        "玉米土豆饼",
+        "Corn potato cakes",
+        30
+      ],
+      [
+        "corn",
+        "egg",
+        "玉米炒蛋",
+        "Corn & eggs",
+        10
+      ],
+      [
+        "corn",
+        "tofu",
+        "玉米拌豆腐",
+        "Corn & tofu salad",
+        10
+      ]
+    ]
+  },
+  "sort": {
+    "sources": [
+      {
+        "zh": "新加坡社区蓝桶的用途",
+        "en": "Mixed recycling in Singapore",
+        "url": "https://www.recycle.gov.sg/blog/recycle-bins-near-me"
+      }
+    ]
+  }
+}

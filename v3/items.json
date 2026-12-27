@@ -1,0 +1,145 @@
+[
+  {
+    "id": "banana",
+    "zh": "香蕉皮",
+    "en": "Banana peel",
+    "bin": "general",
+    "whyZh": "果皮会弄脏回收物。若没有厨余专收或堆肥条件，请放普通垃圾桶。",
+    "whyEn": "Peels can soil recyclables. Use general waste if neither food waste collection nor composting is available.",
+    "url": "https://www.nea.gov.sg/our-services/waste-management/3r-programmes-and-resources/food-waste-management",
+    "question": [
+      "这里没有厨余专收或堆肥。",
+      "No food collection or composting here."
+    ]
+  },
+  {
+    "id": "shampoo",
+    "zh": "洗净的塑料洗发水瓶",
+    "en": "Clean shampoo bottle",
+    "bin": "blue",
+    "whyZh": "这个塑料瓶没有泵头。用完后倒空、冲净、晾干，瓶身就能投进蓝桶。",
+    "whyEn": "This plastic bottle has no pump. Empty, rinse and dry the bottle before putting it in the blue bin.",
+    "url": "https://www.recycle.gov.sg/items/shampoo-bottle"
+  },
+  {
+    "id": "spoon",
+    "zh": "一次性小塑料勺",
+    "en": "Small plastic spoon",
+    "bin": "general",
+    "whyZh": "这种小塑料勺太小，回收时很难分拣。即使洗干净，也放普通垃圾桶。",
+    "whyEn": "Disposable plastic spoons are too small for sorting. Even clean ones go in general waste.",
+    "url": "https://www.recycle.gov.sg/items/plastic-spoon"
+  },
+  {
+    "id": "battery",
+    "zh": "用完的AA碱性电池",
+    "en": "Spent AA alkaline battery",
+    "bin": "battery",
+    "whyZh": "这节碱性干电池外壳完好。送到标明接收电池的电子废物回收点，方便专门处理。",
+    "whyEn": "This used alkaline AA is undamaged. Take it to an e-waste collection point marked for batteries.",
+    "url": "https://www.recycle.gov.sg/items/alkaline-battery"
+  },
+  {
+    "id": "cardboard",
+    "zh": "干净的纸箱",
+    "en": "Clean cardboard box",
+    "bin": "blue",
+    "whyZh": "干净的纸箱能回收。先拆开压平再投蓝桶，就能腾出空间给其他人。",
+    "whyEn": "Clean cardboard can be recycled. Flatten and fold the box to leave space in the blue bin for others.",
+    "url": "https://www.recycle.gov.sg/items/cardboard-box"
+  },
+  {
+    "id": "tissue",
+    "zh": "用过的纸巾",
+    "en": "Used tissue",
+    "bin": "general",
+    "whyZh": "纸巾的纤维很短，难以制成合用的再生纸浆。用过的纸巾放普通垃圾桶。",
+    "whyEn": "Tissue fibres are too short to make good recycled pulp. Put used tissues in general waste.",
+    "url": "https://www.recycle.gov.sg/items/tissue-paper"
+  },
+  {
+    "id": "jar",
+    "zh": "洗净的玻璃罐",
+    "en": "Clean glass jar",
+    "bin": "blue",
+    "whyZh": "玻璃果酱罐能回收。先冲掉黏黏的果酱，再晾干，别让残渣沾到其他回收物。",
+    "whyEn": "Glass jars can go in the blue bin. Rinse out sticky jam and dry the jar to keep other recyclables clean.",
+    "url": "https://www.recycle.gov.sg/items/glass-jar"
+  },
+  {
+    "id": "takeaway",
+    "zh": "洗不净的油腻餐盒",
+    "en": "Permanently oily tub",
+    "bin": "general",
+    "whyZh": "这只塑料餐盒洗后还有油污，要放普通垃圾桶。同款餐盒若能洗净、晾干，就能投蓝桶。",
+    "whyEn": "This plastic tub is still greasy after rinsing, so it goes in general waste. A clean, dry one can go in the blue bin.",
+    "url": "https://www.recycle.gov.sg/items/plastic-takeaway-food-container"
+  },
+  {
+    "id": "paper",
+    "zh": "干净的旧报纸",
+    "en": "Clean newspaper",
+    "bin": "blue",
+    "whyZh": "报纸上印有字和图片也能回收。保持纸张干净干燥，就可以投蓝桶。",
+    "whyEn": "Printed words and pictures are fine. Keep newspapers clean and dry for the blue bin.",
+    "url": "https://www.recycle.gov.sg/items/newspaper"
+  },
+  {
+    "id": "foam",
+    "zh": "泡沫塑料餐盒",
+    "en": "Styrofoam box",
+    "bin": "general",
+    "whyZh": "泡沫餐盒有许多小孔，容易破，也难洗净。看起来干净也要放普通垃圾桶。",
+    "whyEn": "Foam boxes are fragile and their tiny pores make them hard to clean. Even clean-looking ones go in general waste.",
+    "url": "https://www.recycle.gov.sg/items/styrofoam-container"
+  },
+  {
+    "id": "tin",
+    "zh": "洗净的食品罐头盒",
+    "en": "Clean food tin",
+    "bin": "blue",
+    "whyZh": "这只金属罐没有生锈。倒空、冲净并晾干后，就能和纸张、玻璃一起投进蓝桶。",
+    "whyEn": "This metal tin has no rust. Empty, rinse and dry it, then put it in the blue bin with paper and glass.",
+    "url": "https://www.recycle.gov.sg/items/canned-food-can"
+  },
+  {
+    "id": "button",
+    "zh": "用完的纽扣电池",
+    "en": "Spent button cell",
+    "bin": "battery",
+    "whyZh": "请让大人用胶带贴住这颗完好电池的两面，防止短路。再送到接收纽扣电池的电子废物回收点。",
+    "whyEn": "Ask an adult to tape both sides of this intact cell to prevent a short circuit. Take it to an e-waste point that accepts button cells.",
+    "url": "https://www.nea.gov.sg/our-services/waste-management/3r-programmes-and-resources/e-waste-management/where-to-recycle-e-waste"
+  },
+  {
+    "id": "shirt",
+    "zh": "干净完好的旧衣",
+    "en": "Clean used T-shirt",
+    "bin": "cloth",
+    "whyZh": "旧衣不进社区蓝桶。把干净、完好的衣物送到收衣物的纺织品回收箱，例如 Cloop。",
+    "whyEn": "Keep clothes out of blue bins. Take clean clothes in good condition to a textile bin such as Cloop.",
+    "url": "https://www.recycle.gov.sg/materials/textile"
+  },
+  {
+    "id": "phone",
+    "zh": "坏掉的手机",
+    "en": "Broken phone",
+    "bin": "device",
+    "whyZh": "手机要交给接收手机的电子废物回收点。能操作的话，先备份资料、恢复出厂设置。",
+    "whyEn": "Use an e-waste point that accepts phones. Back up and factory-reset the phone first if possible.",
+    "url": "https://www.recycle.gov.sg/materials/ewaste"
+  },
+  {
+    "id": "can",
+    "zh": "有押金标志的空饮料罐",
+    "en": "Empty can with deposit mark",
+    "bin": "return",
+    "whyZh": "想取回 10 分押金？保留完整条码，倒空、不压扁，拿去 Return Right 退瓶机。投蓝桶拿不到退款。",
+    "whyEn": "To get 10¢ back, keep the barcode intact. Bring the empty, uncrushed can to a Return Right machine. Blue bins give no refund.",
+    "url": "https://www.nea.gov.sg/our-services/waste-management/beverage-container-return-scheme/for-consumers",
+    "question": [
+      "去哪里能退 10 分押金？",
+      "Where can you get 10¢ back?"
+    ]
+  }
+]
