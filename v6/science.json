@@ -1,0 +1,447 @@
+{
+  "carbon": {
+    "foods": {
+      "beef": {
+        "name": [
+          "牛肉",
+          "Beef"
+        ],
+        "grams": 9948,
+        "category": "Beef (beef herd)",
+        "proxy": "肉牛群 / Beef herd"
+      },
+      "pork": {
+        "name": [
+          "猪肉",
+          "Pork"
+        ],
+        "grams": 1231,
+        "category": "Pig Meat",
+        "proxy": ""
+      },
+      "lamb": {
+        "name": [
+          "羊肉",
+          "Lamb"
+        ],
+        "grams": 3972,
+        "category": "Lamb & Mutton",
+        "proxy": "绵羊肉 / Lamb & mutton"
+      },
+      "chick": {
+        "name": [
+          "鸡肉",
+          "Chicken"
+        ],
+        "grams": 987,
+        "category": "Poultry Meat",
+        "proxy": "禽肉 / Poultry"
+      },
+      "shrimp": {
+        "name": [
+          "养殖虾",
+          "Farmed prawns"
+        ],
+        "grams": 2687,
+        "category": "Prawns (farmed)",
+        "proxy": ""
+      },
+      "fish": {
+        "name": [
+          "养殖鱼",
+          "Farmed fish"
+        ],
+        "grams": 1363,
+        "category": "Fish (farmed)",
+        "proxy": ""
+      },
+      "tofu": {
+        "name": [
+          "豆腐",
+          "Tofu"
+        ],
+        "grams": 316,
+        "category": "Tofu",
+        "proxy": ""
+      },
+      "egg": {
+        "name": [
+          "鸡蛋",
+          "Eggs"
+        ],
+        "grams": 467,
+        "category": "Eggs",
+        "proxy": ""
+      },
+      "lettuce": {
+        "name": [
+          "生菜",
+          "Lettuce"
+        ],
+        "grams": 53,
+        "category": "Other Vegetables",
+        "proxy": "其他蔬菜 / Other vegetables"
+      },
+      "radish": {
+        "name": [
+          "白萝卜",
+          "Daikon"
+        ],
+        "grams": 43,
+        "category": "Root Vegetables",
+        "proxy": "根茎类蔬菜 / Root vegetables"
+      },
+      "cabbage": {
+        "name": [
+          "包菜",
+          "Cabbage"
+        ],
+        "grams": 51,
+        "category": "Brassicas",
+        "proxy": "十字花科蔬菜 / Brassicas"
+      },
+      "corn": {
+        "name": [
+          "玉米",
+          "Corn"
+        ],
+        "grams": 170,
+        "category": "Maize",
+        "proxy": "玉米类 / Maize"
+      },
+      "tom": {
+        "name": [
+          "番茄",
+          "Tomato"
+        ],
+        "grams": 209,
+        "category": "Tomatoes",
+        "proxy": ""
+      },
+      "peas": {
+        "name": [
+          "豌豆",
+          "Peas"
+        ],
+        "grams": 98,
+        "category": "Peas",
+        "proxy": ""
+      },
+      "onion": {
+        "name": [
+          "洋葱",
+          "Onion"
+        ],
+        "grams": 50,
+        "category": "Onions & Leeks",
+        "proxy": "洋葱与韭葱 / Onions & leeks"
+      },
+      "spud": {
+        "name": [
+          "土豆",
+          "Potato"
+        ],
+        "grams": 46,
+        "category": "Potatoes",
+        "proxy": ""
+      }
+    },
+    "sources": [
+      {
+        "zh": "每公斤食材的排放",
+        "en": "Emissions per kg of food",
+        "url": "https://ourworldindata.org/grapher/ghg-per-kg-poore?tab=table"
+      },
+      {
+        "zh": "供应链各环节排放",
+        "en": "Emissions by supply chain stage",
+        "url": "https://ourworldindata.org/grapher/food-emissions-supply-chain?country=Beef+%28beef+herd%29~Cheese~Poultry+Meat~Milk~Eggs~Rice&tab=table&time=2018..2018"
+      },
+      {
+        "zh": "反刍动物与甲烷",
+        "en": "Livestock and methane",
+        "url": "https://ourworldindata.org/ghg-emissions-by-sector"
+      }
+    ]
+  },
+  "sort": {
+    "sources": [
+      {
+        "zh": "新加坡回收指南 · 查物品与附近回收点",
+        "en": "Recycle.gov.sg · Find items and collection points",
+        "url": "https://www.recycle.gov.sg/"
+      },
+      {
+        "zh": "2030 年新加坡绿色发展蓝图 · 永续生活",
+        "en": "Singapore Green Plan 2030 · Sustainable Living",
+        "url": "https://www.greenplan.gov.sg/key-focus-areas/sustainable-living/"
+      },
+      {
+        "zh": "国家环境局 · 家庭回收指南（PDF）",
+        "en": "NEA · Recycling guide (PDF)",
+        "url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/recycling-guide_v6.pdf"
+      },
+      {
+        "zh": "新加坡社区蓝桶的用途",
+        "en": "Mixed recycling in Singapore",
+        "url": "https://www.recycle.gov.sg/blog/recycle-bins-near-me"
+      }
+    ]
+  },
+  "dinner": {
+    "sources": [
+      {
+        "zh": "NEA · 食材储存表（第 21 页）",
+        "en": "NEA · Storage chart, p. 21",
+        "url": "https://www.nea.gov.sg/docs/default-source/envision/food-waste/love-your-food-handy-guide.pdf#page=21"
+      },
+      {
+        "zh": "SFA · 安全解冻指南",
+        "en": "SFA · Safe thawing",
+        "url": "https://www.sfa.gov.sg/docs/default-source/food-retail/guidelines-on-thawing-of-food.pdf"
+      },
+      {
+        "zh": "SFA · 生熟分开与冷藏",
+        "en": "SFA · Food safety tips",
+        "url": "https://www.sfa.gov.sg/food-safety-tips/safe-food-practices/food-safety-tips"
+      },
+      {
+        "zh": "SFA · 蔬果储存及食品安全",
+        "en": "SFA · A–Z of food safety",
+        "url": "https://www.sfa.gov.sg/tools-and-resources/glossary-a-z-on-food-safety"
+      },
+      {
+        "zh": "美国食品安全网 · 绞肉参考",
+        "en": "US · Ground meat storage",
+        "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts"
+      },
+      {
+        "zh": "新加坡超市多件优惠访谈",
+        "en": "TODAY · Buying more than needed",
+        "url": "https://www.channelnewsasia.com/singapore/every-singaporean-household-throws-away-average-s258-worth-food-year-study-5701201"
+      },
+      {
+        "zh": "本地包装举例 · 虾仁",
+        "en": "FairPrice · Prawns",
+        "url": "https://www.fairprice.com.sg/product/fresh-pick-fish-peeled-prawn-150g-13257473"
+      },
+      {
+        "zh": "本地包装举例 · 小白菜",
+        "en": "FairPrice · Greens",
+        "url": "https://www.fairprice.com.sg/product/simply-finest-xiao-bai-cai-300g-13167889"
+      },
+      {
+        "zh": "本地包装举例 · 小芥兰",
+        "en": "FairPrice · Kai lan",
+        "url": "https://www.fairprice.com.sg/product/china-baby-kai-lan-200g-13284919"
+      },
+      {
+        "zh": "本地包装举例 · 鲜香菇",
+        "en": "FairPrice · Shiitake",
+        "url": "https://www.fairprice.com.sg/product/chef-shiitake-mushroom-250g-13016308"
+      },
+      {
+        "zh": "本地包装举例 · 三文鱼",
+        "en": "FairPrice · Salmon",
+        "url": "https://www.fairprice.com.sg/product/aw-s-market-fresh-salmon-fillet-150-g-90018615"
+      }
+    ],
+    "products": [
+      {
+        "id": "prawn",
+        "name": [
+          "鲜虾",
+          "Fresh prawns"
+        ],
+        "kind": "sea",
+        "weight": 150,
+        "prices": [
+          680,
+          1140,
+          1530
+        ],
+        "end": 1
+      },
+      {
+        "id": "fillet",
+        "name": [
+          "鲈鱼柳",
+          "Sea bass"
+        ],
+        "kind": "sea",
+        "weight": 150,
+        "prices": [
+          620,
+          1080,
+          1490
+        ],
+        "end": 1
+      },
+      {
+        "id": "salmon",
+        "name": [
+          "三文鱼",
+          "Salmon"
+        ],
+        "kind": "sea",
+        "weight": 150,
+        "prices": [
+          1088,
+          1880,
+          2550
+        ],
+        "end": 1
+      },
+      {
+        "id": "snapper",
+        "name": [
+          "小红鲷",
+          "Red snapper"
+        ],
+        "kind": "sea",
+        "weight": 300,
+        "prices": [
+          720,
+          1290,
+          1740
+        ],
+        "end": 1
+      },
+      {
+        "id": "chick",
+        "name": [
+          "鸡腿",
+          "Chicken"
+        ],
+        "kind": "poultry",
+        "weight": 200,
+        "prices": [
+          320,
+          550,
+          735
+        ],
+        "end": 1
+      },
+      {
+        "id": "mince",
+        "name": [
+          "猪绞肉",
+          "Minced pork"
+        ],
+        "kind": "ground",
+        "weight": 150,
+        "prices": [
+          310,
+          540,
+          750
+        ],
+        "end": 1
+      },
+      {
+        "id": "beef",
+        "name": [
+          "牛肉片",
+          "Beef slices"
+        ],
+        "kind": "cut",
+        "weight": 150,
+        "prices": [
+          590,
+          990,
+          1380
+        ],
+        "end": 2
+      },
+      {
+        "id": "pork",
+        "name": [
+          "猪肉片",
+          "Pork slices"
+        ],
+        "kind": "cut",
+        "weight": 150,
+        "prices": [
+          390,
+          660,
+          930
+        ],
+        "end": 2
+      },
+      {
+        "id": "choy",
+        "name": [
+          "小白菜",
+          "Xiao bai cai"
+        ],
+        "kind": "leaf",
+        "weight": 150,
+        "prices": [
+          115,
+          196,
+          270
+        ],
+        "end": 2
+      },
+      {
+        "id": "spinach",
+        "name": [
+          "苋菜",
+          "Bayam"
+        ],
+        "kind": "leaf",
+        "weight": 150,
+        "prices": [
+          119,
+          198,
+          279
+        ],
+        "end": 2
+      },
+      {
+        "id": "kailan",
+        "name": [
+          "小芥兰",
+          "Baby kai lan"
+        ],
+        "kind": "leaf",
+        "weight": 200,
+        "prices": [
+          150,
+          200,
+          297
+        ],
+        "end": 2
+      },
+      {
+        "id": "mushroom",
+        "name": [
+          "鲜香菇",
+          "Shiitake"
+        ],
+        "kind": "fungi",
+        "weight": 125,
+        "prices": [
+          155,
+          260,
+          345
+        ],
+        "end": 3
+      },
+      {
+        "id": "lettuce",
+        "name": [
+          "生菜",
+          "Lettuce"
+        ],
+        "kind": "leaf",
+        "weight": 150,
+        "prices": [
+          148,
+          248,
+          354
+        ],
+        "end": 2
+      }
+    ]
+  }
+}

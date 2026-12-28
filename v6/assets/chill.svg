@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" fill="none" stroke="#163f36" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="60" cy="99" rx="48" ry="6" fill="#357b6d" opacity=".2" stroke="none"/>
+  <!-- Fridge shelf -->
+  <rect x="13" y="9" width="94" height="88" rx="12" fill="#a4dcee"/>
+  <rect x="20" y="17" width="80" height="72" rx="7" fill="#e2faff" stroke="none"/>
+  <path d="M16 29H104M13 81H107" stroke="#418399" stroke-width="5"/>
+  <path d="M25 17H44M54 17H55" stroke="white" stroke-width="5"/>
+  <path d="M27 53H95L91 77Q90 83 82 83H39Q30 83 30 76Z" fill="#8ad5bc"/>
+  <!-- Food visible through the front -->
+  <path d="M34 76Q30 53 44 60T66 61Q84 52 86 72L84 78H38Z" fill="#ffb18e" stroke="none"/>
+  <path d="M36 61 39 75" stroke="#efffff" stroke-width="5"/>
+  <rect x="22" y="41" width="76" height="14" rx="6" fill="#52caa5"/>
+  <path d="M28 47h20" stroke="#9bffcf"/>
+  <rect x="46" y="59" width="28" height="19" rx="4" fill="#fff8d3" stroke-width="3.1"/>
+  <path d="M53 68H66" stroke="#c68140" stroke-width="3.3"/>
+  <path d="M11 84H109" stroke-width="12"/>
+  <path d="M11 84H109" stroke-width="5" stroke="#98e5ff"/>
+  <!-- Cool air -->
+  <g transform="translate(91 26)">
+    <circle r="20" fill="#fff" stroke-width="3.8"/>
+    <path d="M0-12V12M-10-6 10 6M10-6-10 6M-5-10 0-7 5-10M-5 10 0 7 5 10" stroke="#2588bd" stroke-width="3.6"/>
+  </g>
+</svg>

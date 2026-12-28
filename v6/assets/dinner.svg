@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" fill="none" stroke="#163f36" stroke-width="4.6" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="176" cy="233" rx="129" ry="13" fill="#a85338" opacity=".23" stroke="none"/>
+  <!-- Hinged lid -->
+  <g transform="rotate(-22 54 102)">
+    <rect x="48" y="84" width="184" height="25" rx="11" fill="#41af91"/>
+    <rect x="44" y="78" width="192" height="18" rx="8" fill="#8de8d3"/>
+    <path d="M59 86h57" stroke="#d5fff2" stroke-width="5.5"/>
+    <path d="M108 78V65Q108 57 116 57H158Q166 57 166 65V78H152V70H122V78Z" fill="#fbb44f"/>
+  </g>
+  <!-- Open lunchbox and dividers -->
+  <path d="M52 127 84 91Q91 82 106 82H242Q257 82 264 93L291 126Z" fill="#359774"/>
+  <path d="M62 128 86 100H251L281 132" fill="#bdfff2"/>
+  <!-- Greens -->
+  <path d="M104 140Q76 139 70 118C48 112 52 80 76 85C61 62 93 45 106 65C116 40 153 57 143 83Q168 82 149 112Z" fill="#6fc953"/>
+  <path d="M100 138Q56 129 67 108Q71 99 89 104Q84 76 100 78Q111 77 116 95Q124 75 141 86L130 139Z" fill="#bbe954"/>
+  <path d="M105 89 117 133M83 114 113 127M114 115 128 102" stroke="#40894e" stroke-width="5"/>
+  <path d="M86 73q-2-9 8-7M125 65q9-1 9 8" stroke="#d6fa8a" stroke-width="6"/>
+  <path d="M114 127 122 129 120 113 135 139" fill="#dcfff1"/>
+  <!-- Prawn -->
+  <g transform="translate(184 23) rotate(12 57 60)">
+    <path d="M37 45Q28 28 6 32M41 42Q29 14 45 9" stroke-width="3.5"/>
+    <path d="M9 44Q65 4 92 44C115 79 87 112 48 102L39 109 27 92 44 81Q82 90 71 61Q64 47 37 72Z" fill="#ff9468"/>
+    <path d="M51 62Q47 45 52 28M66 57 81 34M74 68 98 65M68 81 81 98" stroke-width="3.6"/>
+    <circle cx="31" cy="48" r="5" fill="#163f36" stroke="none"/>
+    <path d="M59 37 69 40M85 51 88 56" stroke="#ffdeb1" stroke-width="6"/>
+  </g>
+  <!-- Fish -->
+  <g transform="translate(0 -10) rotate(-10 165 100)">
+    <path d="M132 91 140 63 173 78" fill="#3a92cc"/>
+    <path d="M199 102 229 82 224 112 236 126 193 123Z" fill="#469fdb"/>
+    <path d="M106 117C103 83 142 65 175 78Q199 85 209 110Q190 143 135 139Q114 136 106 117Z" fill="#67c7ef"/>
+    <path d="M110 118Q151 98 204 112Q178 144 129 134Q113 129 110 118Z" fill="#fff7d1" stroke="none"/>
+    <path d="M146 86Q163 105 146 123M164 98q7-7 14 0m-3 9q7-7 14 0" stroke-width="3.5"/>
+    <circle cx="130" cy="98" r="6" fill="#163f36" stroke="none"/>
+    <circle cx="132" cy="96" r="1.9" fill="#fff" stroke="none"/>
+    <path d="M120 113q6 8 12 0" stroke-width="3.5"/>
+  </g>
+  <!-- Mint storage box -->
+  <path d="M55 128H290L273 213Q270 233 250 233H96Q74 233 71 212Z" fill="#31ad92"/>
+  <path d="M59 132H276L260 209Q257 221 240 221H89Q77 221 74 208Z" fill="#79dfbf" stroke="none"/>
+  <path d="M83 154 91 197" stroke="#c5fff1" stroke-width="10"/>
+  <path d="M93 207 94 208" stroke="#c5fff1" stroke-width="5"/>
+  <!-- Apron -->
+  <path d="M106 233 109 205 88 148H102L123 200H220L242 148H256L234 205 238 233Z" fill="#ffb649"/>
+  <path d="M109 206Q107 196 118 196H226Q236 196 234 205L238 232H106Z" fill="#ffda7b" stroke-width="4"/>
+  <path d="M155 207H189Q190 226 172 226Q154 226 155 207Z" stroke-width="3" fill="#fff4cf"/>
+  <path d="M172 222Q155 211 166 210Q170 209 172 214Q176 207 181 211Q185 215 172 222Z" fill="#ff765a" stroke="none"/>
+  <!-- Smile -->
+  <g fill="#163f36" stroke="none">
+    <ellipse cx="136" cy="165" rx="6.6" ry="8.6"/>
+    <ellipse cx="208" cy="165" rx="6.6" ry="8.6"/>
+    <ellipse cx="123" cy="178" rx="11.4" ry="6.6" fill="#ff9687"/>
+    <ellipse cx="221" cy="178" rx="11.4" ry="6.6" fill="#ff9687"/>
+    <path d="M156 166Q172 172 188 166C188 196 156 196 156 166Z"/>
+    <path d="M162 180Q172 171 182 180Q172 191 162 180Z" fill="#ff9984"/>
+  </g>
+  <rect x="44" y="120" width="257" height="23" rx="9" fill="#92efdb"/>
+  <path d="M59 131h76" stroke="#eafff4" stroke-width="6"/>
+  <path d="M45 139v17q0 7 6 7h11l-4-20M299 140v17q0 6-8 6h-9l4-20" fill="#35b39a"/>
+  <!-- Clock -->
+  <g transform="translate(287 92) rotate(10)">
+    <path d="M-25-24Q-48-29-28-42Q-8-52-12-32M27-24Q49-29 28-42Q8-52 12-32" fill="#ff914d"/>
+    <circle r="36" fill="#ffbc3e"/>
+    <circle r="27" fill="#fffbe6" stroke-width="3.5"/>
+    <path d="M0-16V0L13 7" stroke-width="6"/>
+    <circle r="4" fill="#163f36" stroke="none"/>
+  </g>
+  <path fill="#fff9af" stroke-width="3.5" d="M36 99q2 14 13 16-11 3-13 16-3-13-13-16 10-2 13-16ZM283 10q2 14 12 15-10 3-12 15-3-12-12-15 9-1 12-15Z"/>
+  <path d="M30 146 15 150M36 158 26 169M324 132 340 139M329 119 345 118" stroke-width="4"/>
+  <!-- Little snow crystal -->
+  <g transform="translate(307 197)" stroke="#163f36" stroke-width="4.2">
+    <path d="M0-20V20M-17-10 17 10M17-10-17 10M-6-16 0-11 6-16M-6 16 0 11 6 16M-16-3-10-6-10-13M16 3 10 6 10 13M10-13 10-6 16-3M-10 13-10 6-16 3"/>
+    <circle r="4.5" fill="#a6ebff" stroke-width="3"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" fill="none" stroke="#163f36" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="59" cy="98" rx="49" ry="6" fill="#357b6d" opacity=".2" stroke="none"/>
+  <!-- Flat freezer bags -->
+  <g transform="rotate(-12 46 52)">
+    <path d="M19 14H72V29L78 79Q79 86 71 86H19Q12 86 13 80L19 29Z" fill="#a7e7ff"/>
+    <path d="M17 23H73" stroke-width="4"/>
+    <path d="M21 48Q23 44 30 44H68L72 80H20Z" stroke="none" fill="#f3a77f"/>
+    <path d="M25 33 22 62" stroke="#fff" stroke-width="5"/>
+  </g>
+  <g transform="rotate(8 70 59)">
+    <path d="M42 25H98V38L104 89Q104 94 97 94H42Q35 94 36 88L42 38Z" fill="#ade1f4"/>
+    <path d="M42 34H98" stroke="#267793"/>
+    <path d="M45 57Q51 52 60 56T88 52L94 54 98 88H42Z" fill="#ff9572" stroke="none"/>
+    <path d="M49 65 57 57M80 88 96 71" stroke="#ffd3a7" stroke-width="4"/>
+    <path d="M48 43 45 68" stroke="#fff" stroke-width="5"/>
+    <rect x="54" y="55" width="31" height="25" rx="4" fill="#fffbdc" stroke-width="3.3"/>
+    <path d="M55 63H84M62 52V58M77 52V58M63 71H73" stroke-width="3.3"/>
+  </g>
+  <g transform="translate(88 26)">
+    <circle r="23" fill="#62caff"/>
+    <path d="M0-15V15M-13-7 13 7M13-7-13 7M-5-13 0-9 5-13M-5 13 0 9 5 13M-13-2-8-5-8-10M13 2 8 5 8 10M8-10 8-5 13-2M-8 10-8 5-13 2" stroke="white" stroke-width="3.3"/>
+  </g>
+</svg>
