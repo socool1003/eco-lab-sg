@@ -1,0 +1,287 @@
+{
+  "carbon": {
+    "foods": {
+      "beef": {
+        "name": [
+          "牛肉",
+          "Beef"
+        ],
+        "grams": 9948,
+        "category": "Beef (beef herd)",
+        "proxy": "肉牛群 / Beef herd"
+      },
+      "pork": {
+        "name": [
+          "猪肉",
+          "Pork"
+        ],
+        "grams": 1231,
+        "category": "Pig Meat",
+        "proxy": ""
+      },
+      "lamb": {
+        "name": [
+          "羊肉",
+          "Lamb"
+        ],
+        "grams": 3972,
+        "category": "Lamb & Mutton",
+        "proxy": "绵羊肉 / Lamb & mutton"
+      },
+      "chick": {
+        "name": [
+          "鸡肉",
+          "Chicken"
+        ],
+        "grams": 987,
+        "category": "Poultry Meat",
+        "proxy": "禽肉 / Poultry"
+      },
+      "shrimp": {
+        "name": [
+          "养殖虾",
+          "Farmed prawns"
+        ],
+        "grams": 2687,
+        "category": "Prawns (farmed)",
+        "proxy": ""
+      },
+      "fish": {
+        "name": [
+          "养殖鱼",
+          "Farmed fish"
+        ],
+        "grams": 1363,
+        "category": "Fish (farmed)",
+        "proxy": ""
+      },
+      "tofu": {
+        "name": [
+          "豆腐",
+          "Tofu"
+        ],
+        "grams": 316,
+        "category": "Tofu",
+        "proxy": ""
+      },
+      "egg": {
+        "name": [
+          "鸡蛋",
+          "Eggs"
+        ],
+        "grams": 467,
+        "category": "Eggs",
+        "proxy": ""
+      },
+      "lettuce": {
+        "name": [
+          "生菜",
+          "Lettuce"
+        ],
+        "grams": 53,
+        "category": "Other Vegetables",
+        "proxy": "其他蔬菜 / Other vegetables"
+      },
+      "radish": {
+        "name": [
+          "白萝卜",
+          "Daikon"
+        ],
+        "grams": 43,
+        "category": "Root Vegetables",
+        "proxy": "根茎类蔬菜 / Root vegetables"
+      },
+      "cabbage": {
+        "name": [
+          "包菜",
+          "Cabbage"
+        ],
+        "grams": 51,
+        "category": "Brassicas",
+        "proxy": "十字花科蔬菜 / Brassicas"
+      },
+      "corn": {
+        "name": [
+          "玉米",
+          "Corn"
+        ],
+        "grams": 170,
+        "category": "Maize",
+        "proxy": "玉米类 / Maize"
+      },
+      "tom": {
+        "name": [
+          "番茄",
+          "Tomato"
+        ],
+        "grams": 209,
+        "category": "Tomatoes",
+        "proxy": ""
+      },
+      "peas": {
+        "name": [
+          "豌豆",
+          "Peas"
+        ],
+        "grams": 98,
+        "category": "Peas",
+        "proxy": ""
+      },
+      "onion": {
+        "name": [
+          "洋葱",
+          "Onion"
+        ],
+        "grams": 50,
+        "category": "Onions & Leeks",
+        "proxy": "洋葱与韭葱 / Onions & leeks"
+      },
+      "spud": {
+        "name": [
+          "土豆",
+          "Potato"
+        ],
+        "grams": 46,
+        "category": "Potatoes",
+        "proxy": ""
+      }
+    },
+    "sources": [
+      {
+        "zh": "每公斤食材的排放",
+        "en": "Emissions per kg of food",
+        "url": "https://ourworldindata.org/grapher/ghg-per-kg-poore?tab=table"
+      },
+      {
+        "zh": "供应链各环节排放",
+        "en": "Emissions by supply chain stage",
+        "url": "https://ourworldindata.org/grapher/food-emissions-supply-chain?country=Beef+%28beef+herd%29~Cheese~Poultry+Meat~Milk~Eggs~Rice&tab=table&time=2018..2018"
+      },
+      {
+        "zh": "反刍动物与甲烷",
+        "en": "Livestock and methane",
+        "url": "https://ourworldindata.org/ghg-emissions-by-sector"
+      }
+    ]
+  },
+  "sort": {
+    "sources": [
+      {
+        "zh": "新加坡回收指南 · 查物品与附近回收点",
+        "en": "Recycle.gov.sg · Find items and collection points",
+        "url": "https://www.recycle.gov.sg/"
+      },
+      {
+        "zh": "2030 年新加坡绿色发展蓝图 · 永续生活",
+        "en": "Singapore Green Plan 2030 · Sustainable Living",
+        "url": "https://www.greenplan.gov.sg/key-focus-areas/sustainable-living/"
+      },
+      {
+        "zh": "国家环境局 · 家庭回收指南（PDF）",
+        "en": "NEA · Recycling guide (PDF)",
+        "url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/recycling-guide_v6.pdf"
+      },
+      {
+        "zh": "新加坡社区蓝桶的用途",
+        "en": "Mixed recycling in Singapore",
+        "url": "https://www.recycle.gov.sg/blog/recycle-bins-near-me"
+      }
+    ]
+  },
+  "waste": {
+    "sources": [
+      {
+        "zh": "新加坡国家环境局 · 购物前检查库存，按需购买",
+        "en": "NEA · Check supplies and buy only what you need",
+        "url": "https://www.nea.gov.sg/docs/default-source/our-services/a-guide-to-3r-practices-for-households.pdf#page=4"
+      },
+      {
+        "zh": "新加坡国家环境局 · 预防食物浪费与分配剩余食物",
+        "en": "NEA · Reducing waste and redistributing unsold food",
+        "url": "https://www.nea.gov.sg/our-services/waste-management/3r-programmes-and-resources/food-waste-management/food-waste-management-strategies"
+      }
+    ],
+    "products": [
+      {
+        "id": "shopyogurt",
+        "name": [
+          "酸奶",
+          "Yogurt"
+        ],
+        "unit": "杯",
+        "price": 200,
+        "verb": "吃了"
+      },
+      {
+        "id": "shopbun",
+        "name": [
+          "菠萝包",
+          "Buns"
+        ],
+        "unit": "个",
+        "price": 150,
+        "verb": "吃了"
+      },
+      {
+        "id": "shoporange",
+        "name": [
+          "橙子",
+          "Oranges"
+        ],
+        "unit": "个",
+        "price": 120,
+        "verb": "吃了"
+      },
+      {
+        "id": "shopsandwich",
+        "name": [
+          "三明治",
+          "Sandwiches"
+        ],
+        "unit": "份",
+        "price": 420,
+        "verb": "吃了"
+      },
+      {
+        "id": "shopmilk",
+        "name": [
+          "小盒牛奶",
+          "Milk cartons"
+        ],
+        "unit": "盒",
+        "price": 180,
+        "verb": "喝了"
+      },
+      {
+        "id": "shopapple",
+        "name": [
+          "苹果",
+          "Apples"
+        ],
+        "unit": "个",
+        "price": 130,
+        "verb": "吃了"
+      },
+      {
+        "id": "shopegg",
+        "name": [
+          "鸡蛋",
+          "Eggs"
+        ],
+        "unit": "个",
+        "price": 40,
+        "verb": "吃了"
+      },
+      {
+        "id": "shopbanana",
+        "name": [
+          "香蕉",
+          "Bananas"
+        ],
+        "unit": "根",
+        "price": 60,
+        "verb": "吃了"
+      }
+    ]
+  }
+}
