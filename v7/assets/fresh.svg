@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" fill="none" stroke="#163f36" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+  <ellipse cx="58" cy="98" rx="47" ry="6" fill="#357b6d" opacity=".18" stroke="none"/>
+  <path d="M10 59 24 32H95L109 59Z" fill="#5cbfac"/>
+  <!-- Kitchen towel -->
+  <path d="M20 80 9 25 18 29 25 22 36 29 45 20 53 26 66 18 71 26 81 21 90 30 105 24 97 80Z" fill="#fffdf0" stroke-width="3.4"/>
+  <path d="M17 35 24 64M97 36 93 52" stroke="#95c9c3" stroke-width="3.4" stroke-dasharray="3 5"/>
+  <!-- Leafy greens -->
+  <path d="M50 65Q24 58 28 42Q23 31 37 32Q37 20 47 22Q56 4 66 19Q87 9 82 32Q103 47 77 67Z" fill="#65c565"/>
+  <path d="M47 73Q15 70 22 49Q18 37 33 40Q41 29 54 44Q67 24 81 40Q97 34 93 54Q101 67 74 75Z" fill="#b0e85b"/>
+  <path d="M57 72 50 49M54 61 34 52M63 69 74 49M71 59 84 53" stroke="#4f9857"/>
+  <path d="M55 33 57 27M30 49 34 46" stroke="#ecffb7" stroke-width="5"/>
+  <!-- Transparent container -->
+  <path d="M12 64H107L102 87Q101 94 92 94H29Q20 94 18 87Z" fill="#8be5d6"/>
+  <path d="M16 62H96L91 78 84 74 77 81 68 74 60 81 50 76 41 82 30 77 20 80Z" stroke-width="3" fill="#fffeee"/>
+  <rect x="8" y="58" width="103" height="11" rx="5" fill="#5bc7ac"/>
+  <path d="M18 63H46" stroke="#dffff6" stroke-width="3.5"/>
+  <path d="M89 9Q88 19 81 21Q88 22 89 31Q91 22 98 21Q91 19 89 9Z" transform="translate(11 -3)" fill="#ffdd72" stroke-width="3"/>
+</svg>
