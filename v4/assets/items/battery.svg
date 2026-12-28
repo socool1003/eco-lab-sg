@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="case" x1="0" y1="0" x2="85%" y2="90%"><stop offset="0%" stop-color="#397c83"/><stop offset="50%" stop-color="#15565a"/><stop offset="100%" stop-color="#0f4241"/></linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="85%" y2="90%"><stop offset="0%" stop-color="#ffe563"/><stop offset="50%" stop-color="#ffb331"/><stop offset="100%" stop-color="#f48420"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="85%" y2="90%"><stop offset="0%" stop-color="#fafcf2"/><stop offset="50%" stop-color="#c6e2de"/><stop offset="100%" stop-color="#83a8ac"/></linearGradient>
+  </defs>
+  <g stroke="#21453b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" transform="rotate(30 60 60)">
+    <path fill="url(#metal)" d="M51 18V7Q51 3 60 3Q69 3 69 7V18Z"/>
+    <ellipse cx="60" cy="7" rx="8.4" ry="3" fill="#f8fbee" stroke-width="1.8"/>
+    <path fill="url(#metal)" d="M35 20Q35 13 51 12V16Q60 20 69 16V12Q85 13 85 20V109C85 121 35 121 35 109Z"/>
+    <path fill="url(#case)" d="M35 47H85V104C85 116 35 116 35 104Z"/>
+    <path fill="url(#top)" d="M35 20C35 30 85 30 85 20V49C85 59 35 59 35 49Z"/>
+    <path fill="#0b3332" stroke="none" opacity=".26" d="M74 27L83 24.5V104L74 108Z"/>
+    <path fill="none" stroke="#ffffff" stroke-width="5" opacity=".38" d="M43 30V47M43 58V100"/>
+    <path fill="none" stroke-width="3.7" d="M53 41H67M60 34V48"/>
+    <path fill="#ffcd42" stroke-width="1.6" d="M65 61L50 79H59L55 92L71 72H62Z"/>
+    <path fill="none" stroke="#e8f7ea" stroke-width="2.2" d="M51 103L54 95H55L58 103M53 100H57M62 103L65 95H66L69 103M64 100H68"/>
+  </g>
+</svg>

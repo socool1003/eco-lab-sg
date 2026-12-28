@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="peel" x1="0" y1="0" x2="85%" y2="90%"><stop offset="0%" stop-color="#ffec79"/><stop offset="50%" stop-color="#ffd846"/><stop offset="100%" stop-color="#f6a633"/></linearGradient>
+    <linearGradient id="inside" x1="0" y1="0" x2="85%" y2="90%"><stop offset="0%" stop-color="#fffbe0"/><stop offset="100%" stop-color="#fff0a6"/></linearGradient>
+    <linearGradient id="curl" x1="0" y1="0" x2="85%" y2="90%"><stop offset="0%" stop-color="#fff478"/><stop offset="50%" stop-color="#ffd948"/><stop offset="100%" stop-color="#e79629"/></linearGradient>
+  </defs>
+  <g stroke="#21453b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-5 60 60)">
+    <path fill="url(#peel)" d="M52 52Q60 35 50 19L50 13 59 10Q66 11 65 17L65 21Q72 35 71 45C77 41 86 36 92 36Q101 36 97 42C90 50 88 62 69 72L48 66Z"/>
+    <path fill="#e69724" stroke="none" d="M65 26Q70 38 68 51Q81 41 90 39Q79 56 65 60Z"/>
+    <path fill="#965b3b" d="M50 19Q44 14 49 11L59 8Q65 7 66 12L65 17Q58 14 50 19Z"/>
+    <path fill="none" stroke="#fff7ae" stroke-width="4" d="M56 23Q60 31 58 40"/>
+    <path fill="url(#peel)" d="M45 54C34 50 19 54 10 42C6 37 5 49 12 61Q25 83 53 74L58 63Z"/>
+    <path fill="url(#inside)" d="M10 42C24 55 37 39 52 45Q61 48 64 59L47 68C45 54 23 67 10 42Z"/>
+    <path fill="url(#peel)" d="M60 60Q78 42 91 55Q99 64 110 62Q115 63 111 69Q103 82 91 82Q79 83 63 73Z"/>
+    <path fill="url(#inside)" d="M61 61Q80 46 90 54Q100 64 110 62Q105 71 96 71C82 72 79 58 68 71Z"/>
+    <path fill="url(#curl)" d="M67 55C49 51 38 63 34 82C32 95 25 96 18 95Q13 95 16 99Q27 113 48 107C65 102 68 85 73 75Q77 68 83 68C80 62 73 56 67 55Z"/>
+    <path fill="url(#inside)" d="M74 61C49 54 56 110 17 97C27 98 32 94 34 81C39 57 54 46 74 61Z"/>
+    <path fill="none" stroke="#fff7a5" stroke-width="3.4" d="M48 99Q57 94 60 83M63 77L65 73"/>
+    <path fill="none" stroke="#aa6329" stroke-width="2" d="M33 67L35 68M28 67L28 66M85 74L86 75M65 35V36M51 89L51 90"/>
+  </g>
+</svg>
