@@ -1,4 +1,4 @@
-const key='eco-v7-dinner-7fe79e607b47';
+const key='eco-v7-dinner-7f660e5a2969';
 const files=[
   "./",
   "app.js",
